@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: clinical-documentation
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    autoDeploy: true
